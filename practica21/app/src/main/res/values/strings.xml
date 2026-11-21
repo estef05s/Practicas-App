@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">practice2.1</string>
+    <string name="materia">Desarrollo de aplicaciones moviles </string>
+    <string name="nombre">Gloria Estefania</string>
+    <string name="title">Práctica 2.1</string>
+    <string name="back_btn">Atrás</string>
+    <string name="back_btn_desc">Atrás</string>
+    <string name="bottom_btn">Inicio</string>
+    <string name="bottom_app_bar">Inicio</string>
+    <string name="home_fab_text">Añadir</string>
+    <string name="texto_snackbar">Hola, soy un Snackbar! &lt;3</string>
+    <string name="image_description">Foto de perfil</string>
+    <string name="apellido">Salas Arellano</string>
+    <string name="options_menu">Menú de opciones</string>
+    <string name="profile">Perfil</string>
+    <string name="config">Configuración</string>
+    <string name="logout">Cerrar sesión</string>
+    <string name="email">Correo</string>
+    <string name="sms">SMS</string>
+    <string name="location">Ubicación</string>
+    <string name="title_activity_second">SecondActivity</string>
+    <string name="second_activity">Segunda Actividad</string>
+</resources>

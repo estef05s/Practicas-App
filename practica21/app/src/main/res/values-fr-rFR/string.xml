@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">practice2.1</string>
+    <string name="materia">développer d\'application mobile </string>
+    <string name="nombre">Gloria Estefania\nSalas Arellano</string>
+    <string name="title">Pratique 2.1</string>
+    <string name="back_btn">Retour</string>
+    <string name="back_btn_desc">Retour</string>
+    <string name="bottom_btn">Accueil</string>
+    <string name="bottom_app_bar">Accueil</string>
+    <string name="home_fab_text">Ajouter</string>
+    <string name="texto_snackbar">Bonjour, je suis un Snackbar! &lt;3</string>
+    <string name="image_description">Photo de profil</string>
+    <string name="apellido">Salas Arellano</string>
+    <string name="options_menu">Menu d\'options</string>
+    <string name="profile">Profil</string>
+    <string name="config">Paramètres</string>
+    <string name="logout">Déconnexion</string>
+    <string name="email">E-mail</string>
+    <string name="sms">SMS</string>
+    <string name="location">Emplacement</string>
+    <string name="second_activity">Deuxième Activité</string>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">practice2.1</string>
+    <string name="materia">developmnet application mobile</string>
+    <string name="nombre">Gloria Estefania\nSalas Arellano</string>
+    <string name="title">Practice 2.1</string>
+    <string name="back_btn">Back</string>
+    <string name="back_btn_desc">Back</string>
+    <string name="bottom_btn">Home</string>
+    <string name="bottom_app_bar">Home</string>
+    <string name="home_fab_text">Add</string>
+    <string name="texto_snackbar">Hello, I am a Snackbar! &lt;3</string>
+    <string name="image_description">Profile picture</string>
+    <string name="apellido">Salas Arellano</string>
+    <string name="options_menu">Options menu</string>
+    <string name="profile">Profile</string>
+    <string name="config">Settings</string>
+    <string name="logout">Logout</string>
+    <string name="email">Email</string>
+    <string name="sms">SMS</string>
+    <string name="location">Location</string>
+    <string name="second_activity">Second Activity</string>
+
+</resources>
